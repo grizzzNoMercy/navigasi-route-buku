@@ -46,9 +46,9 @@ class BookListScreen extends StatelessWidget {
       'pdf': 'assets/pdf/book6.pdf',
     },
     {
-      'title': 'Cracking the Coding Interview',
-      'author': 'Gayle Laakmann McDowell',
-      'description': 'Persiapan lengkap untuk menghadapi wawancara teknis di perusahaan teknologi.',
+      'title': 'Introduction to Algorithms',
+      'author': 'Thomas H. Cormen',
+      'description': 'Buku teks komprehensif yang membahas berbagai algoritma secara mendalam.',
       'pdf': 'assets/pdf/book7.pdf',
     },
     {
